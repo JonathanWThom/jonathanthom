@@ -24,7 +24,7 @@
   "license": "ISC",
   "devDependencies": {
     "@axe-core/playwright": "^4.11.1",
-    "@playwright/test": "^1.59.1",
+    "@playwright/test": "^1.66.1",
     "htmlhint": "^1.9.2",
     "sharp": "^0.35.3",
     "stylelint": "^17.6.0",
