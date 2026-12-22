@@ -23,7 +23,7 @@
   "author": "Jonathan Thom",
   "license": "ISC",
   "devDependencies": {
-    "@axe-core/playwright": "^4.11.1",
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.1",
     "htmlhint": "^1.9.2",
     "sharp": "^0.35.3",
